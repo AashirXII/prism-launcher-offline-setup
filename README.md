@@ -1,25 +1,15 @@
-# Prism offline
-A PowerShell script that bypass Microsoft account verification, allowing you to use offline accounts without owning a Minecraft license.
-
 ## ⚠️ Disclaimer
 
-> **This script is for educational purposes only.** Bypassing account verification may violate Minecraft's Terms of Service. Use at your own risk. The author is not responsible for any consequences, including account bans or legal action.
+> **This script is for educational purposes only.** Bypassing account verification may violate Minecraft's Terms of Service. Use it if u want? I'm not taking bs responsibilities including account bans or anything.
 
 
-# 🎯 What it does
+# What it does 🎯
 This script creates/overwrites the accounts.json file in Prism Launcher's configuration directory with pre-configured account settings that trick the launcher into thinking a valid Microsoft account with Minecraft entitlement exists.
 
-# ✅ Tested On
+# Tested On ✅ 
 * Prism Launcher Version: [9.4](https://github.com/PrismLauncher/PrismLauncher/releases/tag/9.4) (Recommended)
 
 * Operating System: Windows 10/11
-
-# 📋 Prerequisites
-* Windows
-
-* Prism Launcher installed
-
-* PowerShell
 
 # 🚀 Usage
 Just run the script in powershell...
@@ -42,9 +32,9 @@ $accountsObj | ConvertTo-Json -Compress -Depth 10 | Set-Content -Path "$env:APPD
 # 🔀 Alternatively
 Run on Powershell
 ```
-irm https://raw.githubusercontent.com/AashirXII/prism-offline/main/setup.ps1 | iex
+irm https://raw.githubusercontent.com/AashirXII/prism-launcher-offline-setup/main/setup.ps1 | iex
 ```
-# 🎮 Adding Offline Accounts (Post-Script)
+# Adding Offline Accounts (Post-Script)
 After running the script successfully:
 
 1. Launch Prism Launcher
@@ -62,16 +52,10 @@ After running the script successfully:
 You're now ready to play!
 
 # 🔄 Restoring Original State
-To revert to normal Microsoft account login:
-
-1. Close Prism Launcher
-
-2. Delete accounts.json from %APPDATA%\PrismLauncher\
-
-3. Restart Prism Launcher
-
-4. Log in normally with your Microsoft account
-
+To revert to normal Microsoft account login you need to remove the accounts.json folder from the appdata you can run this :
+```
+irm https://raw.githubusercontent.com/AashirXII/prism-launcher-offline-setup/main/remove.ps1 | iex
+```
 # 🐛 Troubleshooting
 
 | Issue | Solution |
